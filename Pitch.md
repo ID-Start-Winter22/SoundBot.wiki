@@ -1,5 +1,3 @@
-# Pitch
-
 Wo kann der Chatbot eingesetzt werden?
     -
 ***
