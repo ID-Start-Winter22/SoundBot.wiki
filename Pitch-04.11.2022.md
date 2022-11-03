@@ -11,7 +11,9 @@ Warum will ich den Chatbot als Nutzer verwenden? Was ist unsere Hypothese?
 - Um auch andere Genres anzuhören
 - 
 
-
+***
+Namensvorschläge:
+- SoundBot
 
 ***
 https://labs.polsys.net/playground/spotify/
