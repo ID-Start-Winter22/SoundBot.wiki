@@ -1,6 +1,6 @@
 Wo kann der Chatbot eingesetzt werden?
 - In Apps wie Spotify
-- 
+- Im Browser 
 ***
 Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots?
 - Er kann bezogen auf Künstler/Genre ähnliche Künstler/Genres ermitteln und ausgeben
