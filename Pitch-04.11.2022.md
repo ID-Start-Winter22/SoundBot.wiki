@@ -23,3 +23,5 @@ https://labs.polsys.net/playground/spotify/
 
 http://trademarkg.com/musicmap/
 ![Bildschirm­foto 2022-11-03 um 18 09 54](https://user-images.githubusercontent.com/115628643/199788648-5282f9e0-3f27-4ea1-9eb7-cd1f951b1f62.jpg)
+
+https://www.statsforspotify.com/
