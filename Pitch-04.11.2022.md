@@ -18,10 +18,15 @@ Namenssammlung:
 - SpotiBot
 
 ***
+Artist Map
 https://labs.polsys.net/playground/spotify/
 ![Bildschirm­foto 2022-11-03 um 18 04 04](https://user-images.githubusercontent.com/115628643/199788033-1eb094dc-314e-4f70-9485-3fe5abfdc80d.jpg)
 
+***
+Music Genre Map
 http://trademarkg.com/musicmap/
 ![Bildschirm­foto 2022-11-03 um 18 09 54](https://user-images.githubusercontent.com/115628643/199788648-5282f9e0-3f27-4ea1-9eb7-cd1f951b1f62.jpg)
 
+***
+Spotify Stats
 https://www.statsforspotify.com/
