@@ -34,4 +34,5 @@ http://trademarkg.com/musicmap/
 Spotify Stats
 https://www.statsforspotify.com
 ![Bildschirm­foto 2022-11-03 um 18 20 52](https://user-images.githubusercontent.com/115628643/199790997-ed6fb7ae-31a2-452c-861d-99479490dc60.jpg)
-/
+![Bildschirm­foto 2022-11-03 um 18 20 00](https://user-images.githubusercontent.com/115628643/199791081-8c6f630e-ce72-4d62-86b1-7ff0ba33cda8.jpg)
+
