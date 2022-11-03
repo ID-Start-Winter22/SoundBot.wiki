@@ -15,7 +15,7 @@ Warum will ich den Chatbot als Nutzer verwenden? Was ist unsere Hypothese?
 ***
 Namenssammlung:
 - SoundBot
-- SpottiBot
+- SpotiBot
 
 ***
 https://labs.polsys.net/playground/spotify/
