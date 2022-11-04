@@ -13,10 +13,6 @@ Warum will ich den Chatbot als Nutzer verwenden? Was ist unsere Hypothese?
 - Um auch andere Genres anzuhören
 - Um Inspiration zu bekommen
 
-***
-Namens Sammlung:
-- SoundBot
-- SpotiBot
 
 ***
 
