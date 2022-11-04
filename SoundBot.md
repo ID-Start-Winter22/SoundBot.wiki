@@ -3,7 +3,7 @@
 - Im Browser 
 - WhatsApp / Telegram
 ***
-**Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots?**
+**Was kann der Chatbot?**
 - Smalltalk
 - Er kann bezogen auf Künstler/Genre ähnliche Künstler/Genres ermitteln und ausgeben
 - (eventuell später noch Spotify Stats abrufen können)
