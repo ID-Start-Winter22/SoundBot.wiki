@@ -4,6 +4,7 @@ Wo kann der Chatbot eingesetzt werden?
 - WhatsApp / Telegram
 ***
 Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots?
+- Smalltalk
 - Er kann bezogen auf Künstler/Genre ähnliche Künstler/Genres ermitteln und ausgeben
 - (eventuell später noch Spotify Stats abrufen können)
 ***
