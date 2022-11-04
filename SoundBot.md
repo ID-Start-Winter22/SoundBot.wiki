@@ -1,4 +1,4 @@
-Wo kann der Chatbot eingesetzt werden?
+*Wo kann der Chatbot eingesetzt werden?*
 - In Apps wie Spotify
 - Im Browser 
 - WhatsApp / Telegram
