@@ -21,7 +21,7 @@ Genommen:
 Ideen:
 - SoundBot
 - Genrenator
-
+- MusikBot
 Genommen:
 ## Verhalten des Chatbots
 
