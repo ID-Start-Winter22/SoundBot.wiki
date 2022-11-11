@@ -23,6 +23,7 @@ Ideen:
 - Genrenator
 - MusikBot
 - Fi.Ne.Music (Find New Music)
+
 Genommen:
 ## Verhalten des Chatbots
 
