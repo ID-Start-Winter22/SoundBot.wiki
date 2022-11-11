@@ -5,10 +5,18 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 **Beschreibung**
 ***
 **Icons**
+
+Ideen:
+
+Genommen:
 ***
 **Namen**
+
+Ideen:
 - SoundBot
 - Genrenator
+
+Genommen:
 ## Verhalten des Chatbots
 
 ## Design
