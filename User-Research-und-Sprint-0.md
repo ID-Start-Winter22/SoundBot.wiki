@@ -22,7 +22,7 @@ Ideen:
 - SoundBot
 - Genrenator
 - MusikBot
-- Fi.Ne.Music (Find New Music)
+- Fi.Ne-Music (Find New Music)
 
 Genommen:
 ## Verhalten des Chatbots
