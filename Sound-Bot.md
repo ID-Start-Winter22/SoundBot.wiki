@@ -1,3 +1,6 @@
+**Namens-Ideen**
+- SoundBot
+- Genrenator
 **Wo kann der Chatbot eingesetzt werden?**
 - In Apps wie Spotify
 - Im Browser 
