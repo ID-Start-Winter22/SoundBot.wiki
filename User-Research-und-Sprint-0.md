@@ -26,6 +26,7 @@ Ideen:
 
 Genommen:
 ## Verhalten des Chatbots
+Storyboards:
 
 ## Design
 
