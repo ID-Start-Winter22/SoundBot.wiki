@@ -16,10 +16,10 @@ Ideen:
 
 ![Chatbot Icon 1](https://user-images.githubusercontent.com/116879648/202681855-bdce27c4-5259-4ec6-8917-c60eb5fbb07a.png)
 
-Leo
+
 ![Frame 5](https://user-images.githubusercontent.com/115628643/202691097-e3eed50c-d2d7-443c-86c3-6a34cbf400c5.png)
 
-
+Leo
 
 
 
