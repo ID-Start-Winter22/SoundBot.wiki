@@ -14,6 +14,9 @@ Ideen:
 
 ![3](https://user-images.githubusercontent.com/80675028/201342162-a309112b-1a66-4890-9eb4-3df1a9bacffc.png)
 
+![Chatbot Icon 1](https://user-images.githubusercontent.com/116879648/202681855-bdce27c4-5259-4ec6-8917-c60eb5fbb07a.png)
+
+
 Genommen:
 ***
 **Namen**
