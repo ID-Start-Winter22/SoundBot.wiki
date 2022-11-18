@@ -14,11 +14,18 @@ Ideen:
 
 ![3](https://user-images.githubusercontent.com/80675028/201342162-a309112b-1a66-4890-9eb4-3df1a9bacffc.png)
 
-![Chatbot Icon 1](https://user-images.githubusercontent.com/116879648/202681855-bdce27c4-5259-4ec6-8917-c60eb5fbb07a.png)
+Beno:
+
+![Chatbot Icon State1](https://user-images.githubusercontent.com/116879648/202691182-c9348684-f04a-43fb-a02b-216bfd82f817.png)
+![Chatbot Icon State2](https://user-images.githubusercontent.com/116879648/202691218-00a42a64-be32-48d8-8c88-3f33044ac69e.png)
+![Chatbot Icon State3](https://user-images.githubusercontent.com/116879648/202691239-d15957a7-87ab-4834-9b5d-85e841dff963.png)
 
 
-![Frame 5](https://user-images.githubusercontent.com/115628643/202691097-e3eed50c-d2d7-443c-86c3-6a34cbf400c5.png)
+
 Leo
+![Frame 5](https://user-images.githubusercontent.com/115628643/202691097-e3eed50c-d2d7-443c-86c3-6a34cbf400c5.png)
+
+
 
 
 
