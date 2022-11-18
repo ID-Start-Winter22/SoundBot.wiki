@@ -24,9 +24,10 @@ Beno:
 
 Leo:
 
+![Robot1](https://user-images.githubusercontent.com/115628643/202747676-e757b1df-a184-45d3-afd8-aa0fb362f6c0.jpg)
+![Robot2](https://user-images.githubusercontent.com/115628643/202747695-1ef56b71-aa75-4cf6-a686-2a0ce47475e9.jpg)
 
-![Frame 5](https://user-images.githubusercontent.com/115628643/202691097-e3eed50c-d2d7-443c-86c3-6a34cbf400c5.png)
-![2](https://user-images.githubusercontent.com/115628643/202691555-01874fc7-2fba-4cc5-81c3-803e2430159e.png)
+
 
 
 
