@@ -16,6 +16,10 @@ Ideen:
 
 ![Chatbot Icon 1](https://user-images.githubusercontent.com/116879648/202681855-bdce27c4-5259-4ec6-8917-c60eb5fbb07a.png)
 
+Leo
+![Frame 5](https://user-images.githubusercontent.com/115628643/202689337-634dcfe2-1d13-4e0a-b6c7-d1af2dc3047e.png)
+
+
 
 Genommen:
 ***
