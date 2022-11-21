@@ -14,8 +14,9 @@
 - Um neue Künstler zu entdecken
 - Um auch andere Genres anzuhören
 - Um Inspiration zu bekommen
-
-
+***
+API
+https://developer.spotify.com/
 ***
 
 Artist Map
