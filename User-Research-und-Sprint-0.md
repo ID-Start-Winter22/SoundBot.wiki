@@ -8,10 +8,10 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 
 Ideen:
 
+Samuel:
+
 ![1](https://user-images.githubusercontent.com/80675028/201341553-013997cd-4810-4110-8efb-a85eb305a0dc.png)
-
 ![2](https://user-images.githubusercontent.com/80675028/201341615-d9bc1fbd-6b03-4ced-a61d-bce40f683c58.png)
-
 ![3](https://user-images.githubusercontent.com/80675028/201342162-a309112b-1a66-4890-9eb4-3df1a9bacffc.png)
 
 Beno:
