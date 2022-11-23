@@ -43,8 +43,12 @@ Ideen:
 - Genrenator
 - MusikBot
 - Fi.Ne-Music (Find New Music)
+- NewTunes
 
 Genommen:
+
+***SoundBot***
+
 ## Verhalten des Chatbots
 Storyboards:
 
