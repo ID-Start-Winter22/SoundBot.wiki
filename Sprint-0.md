@@ -7,13 +7,13 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 Der SoundBot soll auf einer humorvollen und lässigen Weise den Nutzenden neue Songs und Artists präsentieren.
 Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet aber auch unter Umständen zynisch sein kann. 
 
+
+
+
 ***
-
-
-
 ## Verhalten des Chatbots 💬
 Storyboards:
-
+***
 ## Design 🎨
 
 1. User Research: Planung, Durchführung von 3-6 Interviews mit Nutzer:innen, die relevant für Euer Thema sind. 
