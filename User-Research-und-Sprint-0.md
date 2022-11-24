@@ -4,6 +4,8 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 ## Charakter des Chatbots
 **Beschreibung**
 
+Der SoundBot soll auf einer humorvollen und lässigen Weise den Nutzenden neue Songs und Artists präsentieren.
+ 
 ***
 
 
