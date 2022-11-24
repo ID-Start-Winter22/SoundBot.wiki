@@ -1,3 +1,6 @@
+Präsentation:
+https://docs.google.com/presentation/d/1jv7-VMTuHufgbimrDT66sq9WRR-et8g_vBfixjKaUNs/edit?usp=sharing
+
 ## User Research 🔎
 https://drive.google.com/drive/folders/1_DPe8AH6N6Z4XJBvlPo61Eq05EbV1pNs?usp=sharing
 https://forms.gle/YPs5ty8YLAz5xjvz6
