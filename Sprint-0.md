@@ -1,12 +1,12 @@
 ## User Research 🔎
 https://drive.google.com/drive/folders/1_DPe8AH6N6Z4XJBvlPo61Eq05EbV1pNs?usp=sharing
 https://forms.gle/YPs5ty8YLAz5xjvz6
-## Charakter des Chatbots
+## Charakter des Chatbots 👤
 **Beschreibung**
 
 Der SoundBot soll auf einer humorvollen und lässigen Weise den Nutzenden neue Songs und Artists präsentieren.
 Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet aber auch unter Umständen zynisch sein kann. 
- 
+
 ***
 
 
@@ -22,7 +22,7 @@ Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet a
 
 ![SoundBot1](https://user-images.githubusercontent.com/115628643/203818278-f1c4d85c-9075-404a-9a74-349ca82b9181.png)
 ***
-**Namen** 👤
+**Namen**
 
 Ideen:
 - SoundBot
