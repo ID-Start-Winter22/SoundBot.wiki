@@ -42,7 +42,7 @@ Leo:
 
 Genommen:
 ***
-**Namen**
+**Namen** 👤
 
 Ideen:
 - SoundBot
@@ -58,7 +58,7 @@ Genommen:
 ## Verhalten des Chatbots
 Storyboards:
 
-## Design
+## Design 🎨
 
 1. User Research: Planung, Durchführung von 3-6 Interviews mit Nutzer:innen, die relevant für Euer Thema sind. 
 Stakeholder Map und Übersicht über Interviewpartner:innen 
