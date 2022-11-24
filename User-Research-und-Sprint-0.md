@@ -5,11 +5,12 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 **Beschreibung**
 
 Der SoundBot soll auf einer humorvollen und lässigen Weise den Nutzenden neue Songs und Artists präsentieren.
+Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet aber auch unter Umständen zynisch sein kann. 
  
 ***
 
 
-**Icons**
+**Icons** 
 
 Ideen:
 
