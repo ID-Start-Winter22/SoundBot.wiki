@@ -35,7 +35,7 @@ Genommen:
 
 ***SoundBot***
 
-## Verhalten des Chatbots
+## Verhalten des Chatbots 💬
 Storyboards:
 
 ## Design 🎨
