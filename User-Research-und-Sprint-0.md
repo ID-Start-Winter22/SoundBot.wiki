@@ -30,8 +30,8 @@ Beno:
 
 Leo:
 
-![Robot1](https://user-images.githubusercontent.com/115628643/202747676-e757b1df-a184-45d3-afd8-aa0fb362f6c0.jpg)
-![Robot2](https://user-images.githubusercontent.com/115628643/202747695-1ef56b71-aa75-4cf6-a686-2a0ce47475e9.jpg)
+![SoundBot1](https://user-images.githubusercontent.com/115628643/203818278-f1c4d85c-9075-404a-9a74-349ca82b9181.png)
+
 
 
 
