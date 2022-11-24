@@ -1,4 +1,4 @@
-**Name**
+**_SoundBot_**
 ***
 **Wo kann der Chatbot eingesetzt werden?**
 - In Apps wie Spotify
