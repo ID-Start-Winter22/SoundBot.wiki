@@ -11,24 +11,12 @@
 | Leonhard Straub | l.straub@hm.edu |
 
 ***
-**Wo kann der Chatbot eingesetzt werden?**
-- In Apps wie Spotify
-- Im Browser 
-- WhatsApp / Telegram
-***
-**Was kann der Chatbot?**
-- Smalltalk
-- Er kann bezogen auf Künstler/Genre ähnliche Künstler/Genres ermitteln und ausgeben
-- (eventuell später noch Spotify Stats abrufen können)
-***
-**Warum will ich den Chatbot als Nutzer verwenden? Was ist unsere Hypothese?**
-- Um neue Künstler zu entdecken
-- Um auch andere Genres anzuhören
-- Um Inspiration zu bekommen
-***
 ## API ⚙️
 https://developer.spotify.com/
+
 ***
+## Inspo 👀
+
 
 Artist Map
 https://labs.polsys.net/playground/spotify/
