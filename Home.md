@@ -1,4 +1,3 @@
-## SoundBot
 ![BANNER2](https://user-images.githubusercontent.com/115628643/203979173-87acda83-5418-433f-afab-6a4d20ad45a0.png)
 
 
