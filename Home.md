@@ -26,7 +26,7 @@
 - Um auch andere Genres anzuhören
 - Um Inspiration zu bekommen
 ***
-API
+## API ⚙️
 https://developer.spotify.com/
 ***
 
