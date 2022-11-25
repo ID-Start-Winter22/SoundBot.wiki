@@ -2,7 +2,6 @@
 https://drive.google.com/file/d/1digHk6joJyoNJ4-lmr50W6JgB-7WFEtm/view?usp=share_link
 
 ## User Research 🔎
-https://drive.google.com/drive/folders/1_DPe8AH6N6Z4XJBvlPo61Eq05EbV1pNs?usp=sharing
 https://forms.gle/YPs5ty8YLAz5xjvz6
 ## Charakter des Chatbots 👤
 **Beschreibung**
