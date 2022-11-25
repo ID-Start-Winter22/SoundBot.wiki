@@ -3,7 +3,7 @@
 **SoundBot**
 
 ***
-Team
+Team 👥
 
 
 | Team | Mail |
