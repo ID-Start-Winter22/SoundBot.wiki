@@ -3,7 +3,7 @@
 Team
 
 
-| Team | E-mail |
+| Team | Mail |
 |:-----|:------|
 | Leonhard Straub | l.straub@hm.edu |
 
