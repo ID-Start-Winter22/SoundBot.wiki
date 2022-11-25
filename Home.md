@@ -1,5 +1,13 @@
 **_SoundBot_**
 ***
+Team
+
+
+| Team | E-mail |
+|:-----|:------|
+| Leonhard Straub | l.straub@hm.edu |
+
+***
 **Wo kann der Chatbot eingesetzt werden?**
 - In Apps wie Spotify
 - Im Browser 
