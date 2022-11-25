@@ -1,6 +1,7 @@
+## SoundBot
 ![SoundBot1](https://user-images.githubusercontent.com/115628643/203950005-dd256003-29c8-4bd1-8396-ce0f03f06933.png)
 
-## SoundBot
+
 
 ***
 ## Team 👥
