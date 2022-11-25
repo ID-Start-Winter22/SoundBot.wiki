@@ -1,4 +1,6 @@
 **_SoundBot_**
+![Robot1](https://user-images.githubusercontent.com/115628643/203949860-d00f1cdd-ac63-4d4a-a3e2-6b3009382ee0.jpg)
+
 ***
 Team
 
