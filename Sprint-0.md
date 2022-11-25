@@ -9,7 +9,7 @@ https://forms.gle/YPs5ty8YLAz5xjvz6
 
 Der SoundBot soll auf einer humorvollen und lässigen Weise den Nutzenden neue Songs und Artists präsentieren.
 Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet aber auch unter Umständen zynisch sein kann. 
-![Bildschirm­foto 2022-11-25 um 14 36 00](https://user-images.githubusercontent.com/115628643/203996937-10380f89-e012-4602-9a2d-46407a59f8e0.jpg)
+
 
 
 
