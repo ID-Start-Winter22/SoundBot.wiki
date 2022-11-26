@@ -15,7 +15,7 @@ Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet a
 
 ***
 ## Verhalten des Chatbots 💬
-Storyboards:
+Storyboard
 ***
 ## Design 🎨
 
