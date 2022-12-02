@@ -1,4 +1,6 @@
-![BANNER3](https://user-images.githubusercontent.com/115628643/204085975-f31b9793-4af9-4ce9-8c04-c0e6e90d1c0a.png)
+
+![BANNER_NEW](https://user-images.githubusercontent.com/115628643/205302085-49ff6c23-cbee-4f25-b8be-52c9aac55179.png)
+0a.png)
 
 ***
 ## Team 👥
