@@ -14,5 +14,6 @@ https://docs.google.com/presentation/d/1ktl52pCFMTz4AFKQTcacEHlKi7CE4Nm5MNPpRtkI
 2. Entwickeln Sie eine kurze Geschichte über den Bot, analog zu einer Figur aus einem Spielfilm oder Theaterstück. 
 https://docs.google.com/document/d/1DVyzh-lJsfUzotXmvglHgNQEABqZUiZVpYOqMTeCzaE/edit?usp=sharing
 3. Füllen Sie den Conversation Design Canvas und Worksheet (MVA - Minimum Viable Assistant) aus.
+https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764540026710202&cot=14
 4. Entwickeln Sie variationsreiche, zu Ihrer Nutzenden-Gruppe und Charakter des Bots, passende Dialoge. Die Dialoge sollten, sowohl Ihr Thema, als auch Begrüßung, Fehlermeldungen, Fragen, Entschuldigungen, Informationen, Vorschläge, Zusammenfassung und visuelle Elemente (Bilder, emojis, gifs, ...) behandeln.
 5. Dokumentieren bzw. verlinken Sie alle Arbeiten aus dem Bereich Design auf der Wiki Seite zu Sprint 1.
