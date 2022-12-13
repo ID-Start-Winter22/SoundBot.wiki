@@ -1,4 +1,5 @@
 bis 16.12.2022
+
 https://docs.google.com/document/d/1UKuX_y4AhEE_WdJFYiirrN7SAvd1siQrk4NPrx4UV3U/edit?usp=share_link
 ***
 ## Informatik 🤖
