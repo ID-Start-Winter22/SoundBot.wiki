@@ -1,6 +1,6 @@
 bis 16.12.2022
-
-https://docs.google.com/document/d/1UKuX_y4AhEE_WdJFYiirrN7SAvd1siQrk4NPrx4UV3U/edit?usp=share_link
+Verteilung der Aufgeben Sprint 1:
+https://docs.google.com/document/d/1Dwjt6dSoqoxhIWatW2bsacYn67V9volWtfm0Se1rf3M/edit
 ***
 ## Informatik 🤖
 1. Sprint Planung: Das Sprint Ziel ist ein lauffähiger Chatbot mit einfachen Funktionen. Erstellen Sie den Milestone Sprint 1 in Ihrem GitHub Repository. Fügen Sie denjenigen Issues den Milestone Sprint 1 hinzu, die Sie in Sprint 1 bearbeiten können. Falls Issues zu umfangreich sind, erstellen Sie einfachere Issues. Weisen Sie jedes Issue mindestens einem Teammitglied zu (als Asignee ein Teammitglied auswählen).
