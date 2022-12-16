@@ -28,6 +28,7 @@ soon..
 ## ⚙️ API 
 https://developer.spotify.com/
 
+![BANNER_var](https://user-images.githubusercontent.com/115628643/208208138-37afc9d3-64a6-4246-a552-ae354006b21b.png)
 
 
 
