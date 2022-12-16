@@ -4,7 +4,6 @@ https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/
 
 ***
 Abgabe im Team:
-
 1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
 2) Stellen Sie sicher, dass sich alle Teammitglieder in die Teamarbeit einbringen. 
 3) Stellen Sie sicher, dass Ihr Chatbot getestet werden kann. 
