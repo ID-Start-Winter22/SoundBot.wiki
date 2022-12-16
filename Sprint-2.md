@@ -3,6 +3,14 @@ Verteilung der Aufgaben Sprint 2:
 https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/edit?usp=sharing
 
 ***
+Abgabe im Team:
+
+1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
+2) Stellen Sie sicher, dass sich alle Teammitglieder in die Teamarbeit einbringen. 
+3) Stellen Sie sicher, dass Ihr Chatbot getestet werden kann. 
+4) Reflektieren Sie das Chatbot Testing und die Ergebnisse auf der Wiki Seite zu Sprint 2.
+
+***
 ## Informatik 🤖
 Sprint Planung: Das Sprint Ziel ist eine iterativ verbesserter Chatbot. Erstellen Sie den Milestone Sprint 2 in Ihrem GitHub Repository. Fügen Sie denjenigen Issues den Milestone Sprint 2 hinzu, die Sie in Sprint 2 bearbeiten können. Falls Issues zu umfangreich sind, erstellen Sie einfachere Issues. Weisen Sie jedes Issue mindestens einem Teammitglied zu (als Asignee ein Teammitglied auswählen).
 Bearbeiten Sie jeweils ein Issue und dokumentieren Sie in Ihrem Wiki auf der Sprint 2 Wiki Seite, wie Ihre Lösung aussieht. Schreiben Sie im Kommentar des Issues, wo die Dokumentation im Wiki zu finden ist. 
@@ -14,10 +22,3 @@ Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Conc
 Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
 Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
 
-***
-Abgabe im Team:
-
-1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
-2) Stellen Sie sicher, dass sich alle Teammitglieder in die Teamarbeit einbringen. 
-3) Stellen Sie sicher, dass Ihr Chatbot getestet werden kann. 
-4) Reflektieren Sie das Chatbot Testing und die Ergebnisse auf der Wiki Seite zu Sprint 2.
