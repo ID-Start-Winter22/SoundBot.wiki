@@ -31,5 +31,6 @@ https://developer.spotify.com/
 ***
 ![BANNER_var](https://user-images.githubusercontent.com/115628643/208208414-fd6da01c-1d3d-42bd-91e0-91b49307a287.png)
 
+![BANNER_var](https://user-images.githubusercontent.com/115628643/208209103-fce42a2d-f92b-45f5-88d2-82d4f2ba746a.png)
 
 
