@@ -1,7 +1,13 @@
 bis 20.01.2022
 Verteilung der Aufgaben Sprint 2:
 https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/edit?usp=sharing
+***
+Am Ende des 2. Sprint steht ein getesteter, verbesserter und lauffähiger Prototyp Ihres Chatbots. Der lauffähige Prototyp besteht aus
 
+- einem variationsreichen natürlichen Dialog 
+- einem funktionierenden Backend, das passende Logik enthält.
+- Usability Testing wurde durchgeführt.
+- Es gibt in Ihrem Repository eine Wiki Seite zu Sprint 2.
 ***
 Abgabe im Team:
 1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
