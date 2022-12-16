@@ -10,7 +10,7 @@ Wenn du mir einen Artist oder Song vorschlägst, der dir gefällt, kann ich dir 
 Also lets goo…! 🤘
 
 
-### Wofür kann unser Chatbot eingesetzt werden?
+### Wofür kann der SoundBot eingesetzt werden?
 soon...
 
 
