@@ -2,7 +2,9 @@
 ![BANNER_NEW](https://user-images.githubusercontent.com/115628643/205302085-49ff6c23-cbee-4f25-b8be-52c9aac55179.png)
 
 ## Was ist SoundBot?
-Ich bin der SoundBot, Ein Bot der dir ich hilft Inspiration zu finden, um deinen Musikalischen Horizont zu erweitern. Wenn du mir einen Artist oder Song vorschlägst, der dir gefällt, kann ich dir Artists oder Songs liefern, die dir auch gefallen könnten. Also lets goo…! 🤘
+Ich bin der SoundBot, Ein Bot der dir ich hilft Inspiration zu finden, um deinen Musikalischen Horizont zu erweitern. 
+Wenn du mir einen Artist oder Song vorschlägst, der dir gefällt, kann ich dir Artists oder Songs liefern, die dir auch gefallen könnten. 
+Also lets goo…! 🤘
 ***
 ## Team 👥
 
