@@ -13,3 +13,10 @@ Wenn Sie ein Issue vollständig bearbeitet haben, weisen Sie das Issue einem and
 Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
 Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
 Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
+
+Abgabe im Team:
+
+1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
+2) Stellen Sie sicher, dass sich alle Teammitglieder in die Teamarbeit einbringen. 
+3) Stellen Sie sicher, dass Ihr Chatbot getestet werden kann. 
+4) Reflektieren Sie das Chatbot Testing und die Ergebnisse auf der Wiki Seite zu Sprint 2.
