@@ -4,7 +4,12 @@ https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/
 
 ***
 ## Informatik 🤖
-
+Sprint Planung: Das Sprint Ziel ist eine iterativ verbesserter Chatbot. Erstellen Sie den Milestone Sprint 2 in Ihrem GitHub Repository. Fügen Sie denjenigen Issues den Milestone Sprint 2 hinzu, die Sie in Sprint 2 bearbeiten können. Falls Issues zu umfangreich sind, erstellen Sie einfachere Issues. Weisen Sie jedes Issue mindestens einem Teammitglied zu (als Asignee ein Teammitglied auswählen).
+Bearbeiten Sie jeweils ein Issue und dokumentieren Sie in Ihrem Wiki auf der Sprint 2 Wiki Seite, wie Ihre Lösung aussieht. Schreiben Sie im Kommentar des Issues, wo die Dokumentation im Wiki zu finden ist. 
+Wenn Sie ein Issue vollständig bearbeitet haben, weisen Sie das Issue einem anderen Teammitglied als Reviewer zu. Vermerken Sie im Kommentar mögliche Fragen oder Anmerkungen für das Review. Wenn das Review erfolgreich ist, kommentiert der/die Reviewer das Issue und schließt das Issue.
 
 ***
 ## Design 🎨
+Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
+Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
+Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
