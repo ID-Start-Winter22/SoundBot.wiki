@@ -1,5 +1,5 @@
+![BANNER_new](https://user-images.githubusercontent.com/115628643/208204382-6aaa8e73-4a17-4d93-926a-5351bce82200.png)
 
-![BANNER_NEW](https://user-images.githubusercontent.com/115628643/205302085-49ff6c23-cbee-4f25-b8be-52c9aac55179.png)
 
 
 # 👋 Willkommen auf der SoundBot Wiki-Seite.
