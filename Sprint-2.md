@@ -1,4 +1,4 @@
-bis 16.12.2022
+bis 20.01.2022
 Verteilung der Aufgaben Sprint 2:
 
 ***
