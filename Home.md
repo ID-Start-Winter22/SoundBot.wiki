@@ -29,7 +29,8 @@ soon..
 https://developer.spotify.com/
 
 ***
-![BANNER_var](https://user-images.githubusercontent.com/115628643/208208138-37afc9d3-64a6-4246-a552-ae354006b21b.png)
+![BANNER_var](https://user-images.githubusercontent.com/115628643/208208322-6d1901f4-9abb-4ae9-8d6c-66573d92f28f.png)
+
 
 
 
