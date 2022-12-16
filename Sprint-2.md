@@ -3,7 +3,6 @@ Verteilung der Aufgaben Sprint 2:
 https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/edit?usp=sharing
 ***
 Am Ende des 2. Sprint steht ein getesteter, verbesserter und lauffähiger Prototyp Ihres Chatbots. Der lauffähige Prototyp besteht aus
-
 - einem variationsreichen natürlichen Dialog 
 - einem funktionierenden Backend, das passende Logik enthält.
 - Usability Testing wurde durchgeführt.
@@ -23,7 +22,7 @@ Wenn Sie ein Issue vollständig bearbeitet haben, weisen Sie das Issue einem and
 
 ***
 ## Design 🎨
-Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
-Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
-Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
+1) Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
+2) Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
+3) Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
 
