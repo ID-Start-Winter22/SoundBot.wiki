@@ -14,6 +14,7 @@ Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Conc
 Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
 Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
 
+***
 Abgabe im Team:
 
 1) Erstellen Sie ein 'Tag' mit dem Namen 'Sprint2' um den Stand von Code und Dokumentation nach Sprint 2 zu kennzeichnen.
