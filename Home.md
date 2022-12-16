@@ -17,7 +17,7 @@ soon..
 
 
 ***
-### Team 👥
+### 👥 Team 
 | Team | Mail |
 |:-----|:------|
 | Leonhard Straub | l.straub@hm.edu |
@@ -25,7 +25,7 @@ soon..
 | Beno Lakshman | lakshman@hm.edu |
 
 ***
-### API ⚙️
+### ⚙️ API 
 https://developer.spotify.com/
 
 
