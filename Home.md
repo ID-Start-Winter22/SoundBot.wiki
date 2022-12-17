@@ -13,7 +13,7 @@ Der SoundBot ist ein Bot der dir hilft Inspiration zu finden, um deinen Musikali
 Wenn du dem SoundBot einen Artist gibst der dir gefällt kann der Ähnliche Artists finden.
 (aktuell funktionieren nur Michael Jackson, Metallica, Lorna Shore, Frost Clad)
 
-### Funktionen in planung
+### Funktionen in Planung
 
 Wenn du dem SoundBot einen Artist gibst der dir gefällt kann der Ähnliche Artists finden.
 
