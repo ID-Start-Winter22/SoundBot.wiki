@@ -15,7 +15,7 @@ Abgabe im Team:
 4) Reflektieren Sie das Chatbot Testing und die Ergebnisse auf der Wiki Seite zu Sprint 2.
 
 ***
-## Informatik 🤖
+## Informatik ⚙️
 - Sprint Planung: Das Sprint Ziel ist eine iterativ verbesserter Chatbot. Erstellen Sie den Milestone Sprint 2 in Ihrem GitHub Repository. Fügen Sie denjenigen Issues den Milestone Sprint 2 hinzu, die Sie in Sprint 2 bearbeiten können. Falls Issues zu umfangreich sind, erstellen Sie einfachere Issues. Weisen Sie jedes Issue mindestens einem Teammitglied zu (als Asignee ein Teammitglied auswählen).
 - Bearbeiten Sie jeweils ein Issue und dokumentieren Sie in Ihrem Wiki auf der Sprint 2 Wiki Seite, wie Ihre Lösung aussieht. Schreiben Sie im Kommentar des Issues, wo die Dokumentation im Wiki zu finden ist. 
 - Wenn Sie ein Issue vollständig bearbeitet haben, weisen Sie das Issue einem anderen Teammitglied als Reviewer zu. Vermerken Sie im Kommentar mögliche Fragen oder Anmerkungen für das Review. Wenn das Review erfolgreich ist, kommentiert der/die Reviewer das Issue und schließt das Issue.
