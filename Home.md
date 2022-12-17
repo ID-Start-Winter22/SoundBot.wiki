@@ -10,7 +10,8 @@ Der SoundBot ist ein Bot der dir hilft Inspiration zu finden, um deinen Musikali
 
 
 ### Wofür kann der SoundBot eingesetzt werden?
-soon...
+- Ähnliche Songs finden
+- Ähnliche Artists finden
 
 
 ### Was kann der Bot nicht?
