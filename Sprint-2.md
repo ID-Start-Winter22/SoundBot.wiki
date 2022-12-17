@@ -1,4 +1,4 @@
-## Aufgabenverteilung Sprint 2:
+Aufgabenverteilung Sprint 2:
 bis 20.01.2022
 
 https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/edit?usp=sharing
