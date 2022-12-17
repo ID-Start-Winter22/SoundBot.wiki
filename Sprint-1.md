@@ -1,5 +1,5 @@
 bis 16.12.2022
-Aufgabenverteilung Sprint 1:
+### Aufgabenverteilung Sprint 1:
 https://docs.google.com/document/d/1Dwjt6dSoqoxhIWatW2bsacYn67V9volWtfm0Se1rf3M/edit
 ***
 ## Informatik ⚙️
