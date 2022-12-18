@@ -1,5 +1,5 @@
 
-![bannerIconV6](https://user-images.githubusercontent.com/115628643/208322005-3db3f57a-4318-43ae-a86a-a740397dbc75.png)
+![bannerIconV5](https://user-images.githubusercontent.com/115628643/208322074-954e7e43-70cf-4f43-9800-9dc46cac5273.png)
 
 
 
