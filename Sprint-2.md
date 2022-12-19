@@ -1,7 +1,8 @@
 Aufgabenverteilung Sprint 2:
 bis 20.01.2022
 
-https://docs.google.com/document/d/1SSSvUm9siIQ9o2xmFsdu6IYQSdr1VvRCAzx8qGXOmHU/edit?usp=sharing
+https://github.com/ID-Start-Winter22/SoundBot/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+2%22
+
 ***
 Am Ende des 2. Sprint steht ein getesteter, verbesserter und lauffähiger Prototyp Ihres Chatbots. Der lauffähige Prototyp besteht aus
 - einem variationsreichen natürlichen Dialog 
