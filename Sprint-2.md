@@ -1,7 +1,4 @@
 
-![chatbotIconRoundV2](https://user-images.githubusercontent.com/115628643/208518249-d05b95f8-dc29-486e-a609-baa7ca2a7821.png)
-
-
 Aufgabenverteilung Sprint 2:
 bis 20.01.2022
 
