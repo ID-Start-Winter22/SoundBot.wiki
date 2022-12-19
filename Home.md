@@ -18,7 +18,7 @@ Wenn du dem SoundBot einen Artist gibst der dir gefällt kann der Ähnliche Arti
 
 ### Was ist noch geplant? ⚙️
 
-Wenn du dem SoundBot einen Artist gibst der dir gefällt kann der Ähnliche Artists finden.
+Wenn du dem SoundBot einen Songs gibst der dir gefällt kann der Ähnliche Songs finden.
 
 ### Was kann der Bot nicht? 🚫 
 Der Bot kann nicht auf deinen Spotify Account zugreifen.
