@@ -16,7 +16,9 @@ Er ist ein 20 jähriger musikverliebter Roboter, der zwar freundlich antwortet a
 ***
 ## Verhalten des Chatbots 💬
 Storyboard
-***
+![SoundBot_Storyboard](https://user-images.githubusercontent.com/115628643/208729152-b0a8ae2e-f1e4-4519-a8b6-76e2d0e263af.png)
+
+
 ## Design 🎨
 
 1. User Research: Planung, Durchführung von 3-6 Interviews mit Nutzer:innen, die relevant für Euer Thema sind. 
