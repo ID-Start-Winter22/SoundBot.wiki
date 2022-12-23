@@ -27,6 +27,9 @@ Auch das abspielen von Songs ist nicht möglich.
 
 ***
 ## 👥 Team 
+Wir sind Informatik und Design Studenten im ersten Semester, an der Hochschule München. 
+Im Rahmen des Projektmoduls Start, sollen wir einen lauffähigen Chatbot konzipieren und entwickeln. 
+Hierbei gibt es keine Einschränkungen im Anwendungsbereich des Bots.
 | Team | Mail |
 |:-----|:------|
 | Leonhard Straub | l.straub@hm.edu |
