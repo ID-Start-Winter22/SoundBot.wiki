@@ -34,7 +34,7 @@ Auch das abspielen von Songs ist nicht möglich.
 | Beno Lakshman | lakshman@hm.edu |
 
 ***
-## ⚙️ API 
+## 🔄 API 
 https://developer.spotify.com/
 
 ***
