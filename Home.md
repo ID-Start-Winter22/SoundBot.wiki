@@ -28,7 +28,7 @@ Auch das abspielen von Songs ist nicht möglich.
 ***
 ## 👥 Team 
 Wir sind Informatik & Design Studenten an der Hochschule München. Im Rahmen unseres Projektmoduls bauen wir einen Chatbot,
-für den Anwendungsbereich des Bots gibt es keine Einschränkungen. Der Entstehungsprozess besteht aus insgesamt 3 Sprints und die Projektzeit beträgt 3 Monate.
+für den Anwendungsbereich des Bots gibt es keine Einschränkungen. Der Entstehungsprozess beinhaltet insgesamt 3 Sprints. Die Projektzeit beträgt 3 Monate und endet im Januar 2023.
 
 | Team | Mail |
 |:-----|:------|
