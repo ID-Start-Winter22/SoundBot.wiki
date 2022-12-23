@@ -36,6 +36,7 @@ Auch das abspielen von Songs ist nicht möglich.
 ***
 ## 🔄 API 
 https://developer.spotify.com/
+https://de.wikipedia.org/wiki/Wikipedia:Technik/Datenbank/API
 
 ***
 ![bannerIconFaces](https://user-images.githubusercontent.com/115628643/208527827-3e5ea2b0-601c-4478-8de4-173860d05057.png)
