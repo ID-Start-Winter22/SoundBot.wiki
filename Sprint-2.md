@@ -31,3 +31,4 @@ https://drive.google.com/file/d/1prHHlqHNp4I8nFCrkbip6rpTslpuVOvy/view?usp=share
 https://docs.google.com/presentation/d/1Refc8QI4SInelIMLkh-OVO4LntmdCA2cq_LwxLHC-FM/edit?usp=sharing
 3) Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster. ✅
 
+[Look & Feel Iterieren (Sprint 2).pdf](https://github.com/ID-Start-Winter22/SoundBot/files/10450759/Look.Feel.Iterieren.Sprint.2.pdf)
