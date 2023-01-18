@@ -1,11 +1,9 @@
-
-Aufgabenverteilung Sprint 2:
 bis 20.01.2022
 
+Aufgabenverteilung Sprint 2:
 https://github.com/ID-Start-Winter22/SoundBot/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+2%22
 
-Abschlusspräsentation SoundBot
-
+### Abschlusspräsentation SoundBot
 https://docs.google.com/presentation/d/1YXq7ie7BoBIS-KY_MPDIVqhGdRh-4D1kZhW8yJwRU4g/edit?usp=sharing
 
 ***
