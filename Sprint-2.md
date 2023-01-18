@@ -35,11 +35,15 @@ Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Conc
 
 ### Look & Feel Iterieren 🔄
 Aufgabe: 
-Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice. ✅
+Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
 https://drive.google.com/file/d/1prHHlqHNp4I8nFCrkbip6rpTslpuVOvy/view?usp=share_link
 
 ![Look   Feel Iterieren (Sprint 2)](https://user-images.githubusercontent.com/115628643/213288546-8f0b2eb5-e8c3-42e2-8549-4eebb48f7488.png)
 
 ### Creative Vision 🌐
 Aufgabe: 
-Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster. ✅
+Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
+
+SoundBot HTML Seite
+![Creative Vision](https://user-images.githubusercontent.com/115628643/213293078-f7cf6c17-0595-4c5a-aa5e-ed74e75481e2.png)
+
