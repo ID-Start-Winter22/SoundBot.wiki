@@ -28,7 +28,6 @@ Abgabe im Team:
 1) Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
 2) Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice. ✅
 https://drive.google.com/file/d/1prHHlqHNp4I8nFCrkbip6rpTslpuVOvy/view?usp=share_link
-https://docs.google.com/presentation/d/1Refc8QI4SInelIMLkh-OVO4LntmdCA2cq_LwxLHC-FM/edit?usp=sharing
 3) Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster. ✅
+![Look   Feel Iterieren (Sprint 2)](https://user-images.githubusercontent.com/115628643/213288546-8f0b2eb5-e8c3-42e2-8549-4eebb48f7488.png)
 
-[Look & Feel Iterieren (Sprint 2).pdf](https://github.com/ID-Start-Winter22/SoundBot/files/10450759/Look.Feel.Iterieren.Sprint.2.pdf)
