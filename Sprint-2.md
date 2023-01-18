@@ -29,5 +29,7 @@ Abgabe im Team:
 2) Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice. ✅
 https://drive.google.com/file/d/1prHHlqHNp4I8nFCrkbip6rpTslpuVOvy/view?usp=share_link
 3) Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster. ✅
+
+## Look & Feel Iterieren (Sprint 2)
 ![Look   Feel Iterieren (Sprint 2)](https://user-images.githubusercontent.com/115628643/213288546-8f0b2eb5-e8c3-42e2-8549-4eebb48f7488.png)
 
