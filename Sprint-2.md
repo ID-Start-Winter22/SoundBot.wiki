@@ -4,6 +4,8 @@ bis 20.01.2022
 
 https://github.com/ID-Start-Winter22/SoundBot/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+2%22
 
+Abschlusspräsentation SoundBot
+https://docs.google.com/presentation/d/1YXq7ie7BoBIS-KY_MPDIVqhGdRh-4D1kZhW8yJwRU4g/edit?usp=sharing
 ***
 Am Ende des 2. Sprint steht ein getesteter, verbesserter und lauffähiger Prototyp Ihres Chatbots. Der lauffähige Prototyp besteht aus
 - einem variationsreichen natürlichen Dialog 
