@@ -25,6 +25,8 @@ Abgabe im Team:
 
 ***
 ## Design 🎨
+
+### Usability Testing 
 1) Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
 
 
