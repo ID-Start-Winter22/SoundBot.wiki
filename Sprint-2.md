@@ -44,7 +44,7 @@ https://drive.google.com/file/d/1prHHlqHNp4I8nFCrkbip6rpTslpuVOvy/view?usp=share
 Aufgabe: 
 Gestalten Sie für den Chatbot ein digitales Zuhause (Creative Vision), z.B. in Form einer Page / Poster.
 
-SoundBot HTML Seite
+SoundBot HTML Seite (SoundBot/frontend/index.html)
 
 ![Creative Vision 1](https://user-images.githubusercontent.com/115628643/213293322-ab1a47a6-2a80-49e7-96f5-198dd3fafc98.png)
 
