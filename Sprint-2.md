@@ -33,6 +33,61 @@ Aufgabe:
 Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Concept Testing und führen Sie mind. 3 Testings durch. Testen Sie den Chatbot mit ihrer Zielgruppe/ Nutzenden (ideal) oder (zur Not) mit Freunden und Familie. In der Lehrveranstaltung testen Sie mit einem anderen Team, welches Ihnen zugewiesen wird. Dokumentieren Sie die Ergebnisse der Usability Tests (Fotos und Text) und beschreiben Sie, was Sie an ihrem Chatbot verbessern sollten. Führen Sie die Verbesserungen durch.
 
 
+
+### Ablaufplan Usability Testing Soundbot
+
+
+#### Design
+
+Wie wird das Zuhause des Chatbots wahrgenommen?
+
+Wie wird das Icon zum Chatbot empfunden?
+
+Ist die gewählte Farbpalette ansprechend? 
+
+
+#### Informationen zum Bot
+
+Wie klar ist die Beschreibung des Chatbots?
+
+Sind die Funktionen des Bots eindeutig?
+
+Welche Erwartungen kommen auf, bevor der Chatbot verwendet wird?
+
+
+#### Funktionsumfang
+
+Sind die Antworten des Bots zufriedenstellend?
+
+Hat der Bot eine weiterführende Nutzbarkeit als Tool?
+
+Welche Funktionen sind noch erwünscht?
+
+
+#### Charakter des Bots 
+
+Ist ein klarer Charakter des Bots erkennbar?
+
+Sind die Charakterzüge passend zum Chatbot?
+
+Wie kann der Charakter verbessert werden?
+
+
+### Testpersonen
+
+![IMG_2193](https://user-images.githubusercontent.com/116879648/213805759-2e0abd11-b900-43f9-9087-3b2eaa3f8a97.jpeg)
+
+
+Abinaya S., 
+Darsan R.,  Thomas B.
+
+### Testergebnisse
+
+https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141538339&cot=14
+
+
+
+
 ### Look & Feel Iterieren 🔄
 Aufgabe: 
 Iterieren Sie weiter die bereits gestalteten Items (Look&Feel): Icon, Bot Name, Charakter und Tone-of-voice.
