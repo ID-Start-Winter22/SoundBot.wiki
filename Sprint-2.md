@@ -38,38 +38,30 @@ Erstellen Sie ein Skript (Ablaufplan - Vorlage auf Miro) für ein Usability/Conc
 
 **Design**
 
-Wie wird das Zuhause des Chatbots wahrgenommen?
-
-Wie wird das Icon zum Chatbot empfunden?
-
-Ist die gewählte Farbpalette ansprechend? 
+* Wie wird das Zuhause des Chatbots wahrgenommen?
+* Wie wird das Icon zum Chatbot empfunden?
+* Ist die gewählte Farbpalette ansprechend? 
 
 
 **Informationen zum Bot**
 
-Wie klar ist die Beschreibung des Chatbots?
-
-Sind die Funktionen des Bots eindeutig?
-
-Welche Erwartungen kommen auf, bevor der Chatbot verwendet wird?
+* Wie klar ist die Beschreibung des Chatbots?
+* Sind die Funktionen des Bots eindeutig?
+* Welche Erwartungen kommen auf, bevor der Chatbot verwendet wird?
 
 
 **Funktionsumfang**
 
-Sind die Antworten des Bots zufriedenstellend?
-
-Hat der Bot eine weiterführende Nutzbarkeit als Tool?
-
-Welche Funktionen sind noch erwünscht?
+* Sind die Antworten des Bots zufriedenstellend?
+* Hat der Bot eine weiterführende Nutzbarkeit als Tool?
+* Welche Funktionen sind noch erwünscht?
 
 
 **Charakter des Bots **
 
-Ist ein klarer Charakter des Bots erkennbar?
-
-Sind die Charakterzüge passend zum Chatbot?
-
-Wie kann der Charakter verbessert werden?
+* Ist ein klarer Charakter des Bots erkennbar?
+* Sind die Charakterzüge passend zum Chatbot?
+* Wie kann der Charakter verbessert werden?
 
 
 **Testpersonen**
